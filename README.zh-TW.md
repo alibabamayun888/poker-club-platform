@@ -1,4 +1,4 @@
-# Poker Club Platform｜德州撲克俱樂部系統原始碼｜德州撲克原始碼
+# Poker Club Platform｜德州撲克俱樂部原始碼｜德州撲克原始碼
 
 [簡體中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md)
 
