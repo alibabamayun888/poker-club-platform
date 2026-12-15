@@ -1,7 +1,8 @@
-# Poker Club Platform｜德州扑克源码｜德州源码
-
+# Poker Club Platform｜德州扑克俱乐部源码｜｜德州源码Texas Hold'em Poker Source Code
 [简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md)
+**Texas Hold'em Poker Club Platform Source Code** — C++17 high-performance server + Unity cross-platform client. Supports Private Table, Friends Game, Club Alliance, MTT/SNG Tournaments, Agent & Affiliate System. Docker one-click deployment.
 
+**德州扑克俱乐部系统源码** — C++17 高性能服务端 + Unity 跨平台客户端。支持私人牌桌、朋友局、俱乐部联盟、MTT/SNG 锦标赛、代理分销系统。Docker 一键部署。
 <p align="center">
   <img src="https://img.shields.io/badge/C%2B%2B-17-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++17 服务端">
   <img src="https://img.shields.io/badge/Unity-2022+-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity 2022 客户端">
